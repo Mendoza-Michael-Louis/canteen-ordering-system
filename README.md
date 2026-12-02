@@ -20,3 +20,6 @@ Long queues and crowded school canteens make it difficult for students to purcha
 ## Team Members
 - Michael Louis Mendoza
 - CHATGPT <3
+
+## Contributions
+- ChatGPT: These texts and the helped with the repo setup 
