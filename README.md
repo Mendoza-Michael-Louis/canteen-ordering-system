@@ -19,5 +19,4 @@ Long queues and crowded school canteens make it difficult for students to purcha
 
 ## Team Members
 - Michael Louis Mendoza
-
-- MADE BY CHATGPT
+- CHATGPT <3
